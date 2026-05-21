@@ -265,4 +265,4 @@ KageGuard demonstrates a practical implementation of smart home automation using
 
 The modular architecture and future scalability make KageGuard an excellent foundation for advanced IoT-based smart home systems.
 
----ye le readme
+
